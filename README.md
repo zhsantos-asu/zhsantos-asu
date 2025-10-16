@@ -38,12 +38,12 @@ I’m a student learning the basics of web development. I’m interested in tech
 ---
 
 ## GitHub Widget
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zhsantos-asu&show_icons=true&hide_title=true)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME\&show_icons=true\&hide_title=true)
 
 ---
 
 ## Links
 
-* [My GitHub Profile](https://github.com/USERNAME)
+* [My GitHub Profile](https://github.com/zhsantos-asu)
 
